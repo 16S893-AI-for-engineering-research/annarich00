@@ -14,8 +14,8 @@ https://16s893-ai-for-engineering-research.github.io/annarich00/
 ## Walkthrough URL
 
 Use the following URLs to see the walkthrough outcomes from a project assignment.
-//16S893-AI-for-engineering-research.github.io/annarich00/walkthrough-tjc-16/
-//16S893-AI-for-engineering-research.github.io/annarich00/walkthrough-tjc-16-pi-demo/
+https://16S893-AI-for-engineering-research.github.io/annarich00/walkthrough-tjc-16/
+https://16S893-AI-for-engineering-research.github.io/annarich00/walkthrough-tjc-16-pi-demo/
 
 ## Local development
 1. Install dependencies:
