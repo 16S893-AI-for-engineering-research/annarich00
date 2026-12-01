@@ -2,6 +2,12 @@
 
 Static Astro site for the **Agents in a Rendezvous** research project.
 
+# Actual project stored in separate github portfolio below
+
+https://github.com/annarich00/trajectory-copilot.git
+
+Refer to this project site for the operational AI framework and the final project I worked towards throughout the semester. This github has a helpful site that walks through 4 different demos of how the agentic framework flows in creating an operational response for a space operator presented with a rendezvous situation.
+
 ## Live URL
 https://16s893-ai-for-engineering-research.github.io/annarich00/
 
