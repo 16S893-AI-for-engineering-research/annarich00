@@ -2,7 +2,7 @@
 
 Static Astro site for the **Agents in a Rendezvous** research project.
 
-# Actual project stored in separate github portfolio below
+## Actual project stored in separate github portfolio below
 
 https://github.com/annarich00/trajectory-copilot.git
 
